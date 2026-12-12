@@ -1,0 +1,26 @@
+{
+ "trip_name": "桃園 ⇄ 新千歲（北海道薰衣草）",
+ "origin": "TPE",
+ "destination": "CTS",
+ "depart_date": "2027-07-15",
+ "return_date": "2027-07-19",
+ "adults": 2,
+ "outbound_arrive_by": "18:00",
+ "return_depart_after": "10:00",
+ "direct_only": true,
+ "bags_outbound": 1,
+ "bags_return": 2,
+ "target_total": 38000,
+ "alert_below": 34000,
+ "alert_drop": 800,
+ "alert_days_before": 7,
+ "keep_top": 15,
+ "lcc_bag_fee": {
+  "酷航": 925,
+  "虎航": 950,
+  "樂桃": 930,
+  "捷星": 1000,
+  "泰越捷": 1000,
+  "亞洲航空": 1000
+ }
+}
