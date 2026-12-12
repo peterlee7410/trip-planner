@@ -52,21 +52,33 @@
      "estLocalPerNight": 15328,
      "note": "Klook 實查 2027-07-15 雙床禁菸含早 ¥15,328（2026-12-12 查），西11丁目徒歩6分，カルルス温泉大浴場，7/12 前免費取消；入湯稅另計",
      "trackId": "sapporo-livemax-odori",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/1094512-hotel-livemax-premium-sapporoodorikouen/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/1094512-hotel-livemax-premium-sapporoodorikouen/",
+     "photo": "https://i.travelapi.com/lodging/64000000/63510000/63500200/63500185/9d84dadd_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/1094512-hotel-livemax-premium-sapporoodorikouen/",
+     "jalanUrl": "https://www.jalan.net/yad351085/"
     },
     {
      "name": "ＪＲイン札幌",
      "estLocalPerNight": 21704,
      "note": "Klook 實查含早 ¥21,704，札幌駅西改札徒歩4分，隔天移動最方便；未查到大浴場",
      "trackId": "sapporo-jr-inn",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/267387-jr-inn-sapporo/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/267387-jr-inn-sapporo/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/5000000/4450000/4444500/4444420/eea6db85_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/267387-jr-inn-sapporo/",
+     "jalanUrl": "https://www.jalan.net/yad396626/"
     },
     {
      "name": "石狩の湯 ドーミーインPREMIUM札幌",
      "estLocalPerNight": 22733,
      "note": "Klook 實查不含早 ¥22,733，大浴場石狩の湯品質最好，大通徒歩約6分",
      "trackId": "sapporo-dormy-premium",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/436336-dormy-inn-premium-sapporo/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/436336-dormy-inn-premium-sapporo/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/3000000/2540000/2539900/2539889/3eb24498_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/436336-dormy-inn-premium-sapporo/",
+     "jalanUrl": "https://www.jalan.net/yad310500/"
     }
    ]
   },
@@ -82,21 +94,33 @@
      "estLocalPerNight": 18084,
      "note": "Klook 實查 2 晚總 ¥36,168（2026-12-12 查），富良野駅徒歩5-8分，獨立衛浴無大浴場，7/15 前免費取消；唯一落在預算帶",
      "trackId": "furano-sunfuraton",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/238535-hotel-sunfuraton/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/238535-hotel-sunfuraton/",
+     "photo": "https://i.travelapi.com/lodging/10000000/9630000/9622200/9622123/b33a869d_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/238535-hotel-sunfuraton/",
+     "jalanUrl": "https://www.jalan.net/yad387564/"
     },
     {
      "name": "リゾートイン ノースカントリー",
      "estLocalPerNight": 25752,
      "note": "Klook 實查 ¥25,752/晚，離站車7-10分，田園景觀",
      "trackId": "furano-north-country",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/377592-resort-inn-north-country/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/377592-resort-inn-north-country/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/11000000/10010000/10008400/10008327/eaa068e6_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/377592-resort-inn-north-country/",
+     "jalanUrl": "https://www.jalan.net/yad307788/"
     },
     {
      "name": "FURANO NATULUX HOTEL",
      "estLocalPerNight": 31480,
      "note": "Klook 實查 ¥31,480/晚超預算，富良野駅徒歩1分，Relax Spa 大浴場非溫泉；位置優先對照",
      "trackId": "furano-natulux",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/269409-furano-natulux-hotel/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/269409-furano-natulux-hotel/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/7000000/6160000/6154000/6153935/4b59580e_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/269409-furano-natulux-hotel/",
+     "jalanUrl": "https://www.jalan.net/yad364002/"
     }
    ]
   },
@@ -112,21 +136,33 @@
      "estLocalPerNight": 29223,
      "note": "Klook 實查和室禁菸不含早 ¥29,223（2026-12-12 查），溫泉大浴場，札幌/新千歳接駁單程¥1,000要預約，7/11 前免費取消；含餐方案待查",
      "trackId": "noboribetsu-sekisuitei",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/88605-noboribetsu-sekisuitei/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/88605-noboribetsu-sekisuitei/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/17000000/16300000/16294700/16294674/0cda85a1_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/88605-noboribetsu-sekisuitei/",
+     "jalanUrl": "https://www.jalan.net/yad349342/"
     },
     {
      "name": "adex inn",
      "estLocalPerNight": 24311,
      "note": "Klook 實查 ¥24,311 最便宜，但房內無浴缸，靠硫黄泉大浴場＋第一滝本館大浴場免費使用；預算備案",
      "trackId": "noboribetsu-adex-inn",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/494071-adex-inn/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/494071-adex-inn/",
+     "photo": "https://i.travelapi.com/lodging/10000000/9630000/9622200/9622122/945e4d73_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/494071-adex-inn/",
+     "jalanUrl": "https://www.jalan.net/yad340692/"
     },
     {
      "name": "定山渓万世閣ホテルミリオーネ（定山溪替代）",
      "estLocalPerNight": 50066,
      "note": "Klook 實查含早 ¥50,066，札幌站免費接駁動線最順但很貴；預算放寬才選",
      "trackId": "jozankei-manseikaku-milione",
-     "url": "https://www.klook.com/zh-TW/hotels/detail/54003-jozankei-manseikaku-hotel-milione/"
+     "url": "https://www.klook.com/zh-TW/hotels/detail/54003-jozankei-manseikaku-hotel-milione/",
+     "photo": "https://res.klook.com/klook-hotel/image/upload/travelapi/8000000/7480000/7479400/7479392/a916fbdd_z.jpg",
+     "photoCredit": "Klook",
+     "photoPage": "https://www.klook.com/zh-TW/hotels/detail/54003-jozankei-manseikaku-hotel-milione/",
+     "jalanUrl": "https://www.jalan.net/yad319724/"
     }
    ]
   }
@@ -429,6 +465,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sign_of_Farm_Tomita.jpg",
      "artist": "Wikimedia Commons",
      "license": "CC BY-SA 3.0"
+    },
+    {
+     "name": "ラベンダーイースト",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Farm_Tomita_Lavender_East_20260704c.jpg/960px-Farm_Tomita_Lavender_East_20260704c.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Farm_Tomita_Lavender_East_20260704c.jpg",
+     "artist": "掬茶",
+     "license": "CC BY-SA 4.0"
     }
    ]
   },
@@ -591,6 +634,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
      "artist": "663highland",
      "license": "CC BY 2.5"
+    },
+    {
+     "name": "青い池",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Biei_Blue-pond.jpg/960px-Biei_Blue-pond.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg",
+     "artist": "MaedaAkihiko",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "name": "四季彩の丘",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%E5%B1%95%E6%9C%9B%E8%8A%B1%E7%95%91_%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98.jpg/960px-%E5%B1%95%E6%9C%9B%E8%8A%B1%E7%95%91_%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%B1%95%E6%9C%9B%E8%8A%B1%E7%95%91_%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98.jpg",
+     "artist": "T-konno",
+     "license": "CC BY-SA 4.0"
     }
    ]
   },
@@ -743,6 +800,13 @@
      "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_hot_spring_jigokudani.JPG",
      "artist": "User:欅",
      "license": "CC BY-SA 3.0"
+    },
+    {
+     "name": "登別地獄谷",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_27.jpg/960px-Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_27.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jigokudani_(Hell_Valley),_Noboribetsu_Onsen,_Hokkaido,_April_2023_27.jpg",
+     "artist": "Calistemon",
+     "license": "CC BY-SA 4.0"
     }
    ]
   },
@@ -823,7 +887,15 @@
      "query": "新千歳空港 お土産"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "name": "新千歳空港",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/New_Chitose_Airport.jpg/960px-New_Chitose_Airport.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:New_Chitose_Airport.jpg",
+     "artist": "ja:user:Hykw-a4",
+     "license": "CC BY-SA 3.0"
+    }
+   ]
   }
  ],
  "route": [

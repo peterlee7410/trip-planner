@@ -60,4 +60,5 @@ trips/<slug>/
 - 有每日地圖時，`items` 會收進「文字行程」摺疊區，畫面以圖為主。
 - `days[].photos`：實景照片 `[{"name","src","page","artist","license"}]`，由 `python tools/wiki_photos.py --trip trips/<slug>` 或 `plan_trip.py` 自動產生。
   只用維基百科頁面代表圖（Wikimedia Commons，CC／公有領域，附作者與授權），頁面要有座標；日文／中文站名只查日文維基百科；查不到就不放。
-  飯店、餐廳照片版權屬於業者，不嵌入，只在住宿卡片放「照片 ↗」連到じゃらん照片頁。
+  飯店、餐廳照片版權屬於業者，預設不嵌入，只在住宿卡片放「照片 ↗」連到じゃらん照片頁（`jalanUrl` 含 yad 編號時自動產生）。
+- `stays[].candidates[].photo`（選填）：飯店照片縮圖 URL，住宿卡片會渲染（點擊連 `photoPage` 或 `url`）。使用者明確要求附照片時才加，用來源站圖片 URL 熱連結、不下載進 repo，並填 `photoCredit`（來源名，如 `Klook`）與 `photoPage`（來源頁連結）標示出處；`jalanUrl` 照填讓じゃらん與じゃらん照片頁連結一併出現。

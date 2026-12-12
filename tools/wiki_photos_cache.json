@@ -181,5 +181,123 @@
   "license": "CC BY-SA 3.0",
   "lat": 36.57111111,
   "lon": 136.65638889
- }
+ },
+ "狸小路商店街": null,
+ "白金青い池": null,
+ "富良野駅": null,
+ "四季彩の丘": null,
+ "登別地獄谷": null,
+ "大通公園": {
+  "name": "大通公園",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Odori_Park_%2815982613668%29.jpg/960px-Odori_Park_%2815982613668%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Odori_Park_(15982613668).jpg",
+  "artist": "redlegsfan21",
+  "license": "CC BY-SA 2.0",
+  "lat": 43.059722,
+  "lon": 141.346389
+ },
+ "札幌駅": {
+  "name": "札幌駅",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/JR_Sapporo_Sta03n3200.jpg/960px-JR_Sapporo_Sta03n3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta03n3200.jpg",
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "lat": 43.06861111,
+  "lon": 141.35077778
+ },
+ "新千歳空港": {
+  "name": "新千歳空港",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/New_Chitose_Airport.jpg/960px-New_Chitose_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Chitose_Airport.jpg",
+  "artist": "ja:user:Hykw-a4",
+  "license": "CC BY-SA 3.0",
+  "lat": 42.775,
+  "lon": 141.69222222
+ },
+ "ファーム富田": {
+  "name": "ファーム富田",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sign_of_Farm_Tomita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Sign_of_Farm_Tomita.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "lat": 43.41889444,
+  "lon": 142.42658056
+ },
+ "登別駅": {
+  "name": "登別駅",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Noboribetsu_Station_202608.jpg/960px-Noboribetsu_Station_202608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_Station_202608.jpg",
+  "artist": "掬茶",
+  "license": "CC BY-SA 4.0",
+  "lat": 42.45208333,
+  "lon": 141.18044444
+ },
+ "さっぽろテレビ塔": {
+  "name": "さっぽろテレビ塔",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sapporo_television_tower_01.jpg/960px-Sapporo_television_tower_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Sapporo_television_tower_01.jpg",
+  "artist": "欅 (Keyaki)",
+  "license": "CC BY-SA 3.0",
+  "lat": 43.06109167,
+  "lon": 141.35643333
+ },
+ "登別温泉": {
+  "name": "登別温泉",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Noboribetsu_hot_spring_jigokudani.JPG/960px-Noboribetsu_hot_spring_jigokudani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_hot_spring_jigokudani.JPG",
+  "artist": "User:欅",
+  "license": "CC BY-SA 3.0",
+  "lat": 42.49506,
+  "lon": 141.14406
+ },
+ "ラベンダーイースト": null,
+ "桃園國際機場": {
+  "name": "桃園國際機場",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Taoyuan_International_Airport.jpg/960px-Taoyuan_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Taoyuan_International_Airport.jpg",
+  "artist": "毛貓大少爺",
+  "license": "CC BY-SA 2.0",
+  "lat": 25.0775,
+  "lon": 121.23277778
+ },
+ "ニングルテラス": null,
+ "美瑛駅": {
+  "name": "美瑛駅",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/JRHokkaidoB%EF%BD%89ei-eki.JPG/960px-JRHokkaidoB%EF%BD%89ei-eki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:JRHokkaidoB%EF%BD%89ei-eki.JPG",
+  "artist": "Asasa198",
+  "license": "CC BY-SA 3.0",
+  "lat": 43.59105,
+  "lon": 142.46178056
+ },
+ "パッチワークの路": null,
+ "白ひげの滝": {
+  "name": "白ひげの滝",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/960px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "lat": 43.47466667,
+  "lon": 142.63919444
+ },
+ "中富良野駅": {
+  "name": "中富良野駅",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/JR_Furano-Line_Naka-Furano_Station_building.jpg/960px-JR_Furano-Line_Naka-Furano_Station_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:JR_Furano-Line_Naka-Furano_Station_building.jpg",
+  "artist": "Mister0124",
+  "license": "CC BY-SA 4.0",
+  "lat": 43.40566944,
+  "lon": 142.4208
+ },
+ "青い池": {
+  "name": "青い池",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Biei_Blue-pond.jpg/960px-Biei_Blue-pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg",
+  "artist": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "lat": 43.49358333,
+  "lon": 142.61402778
+ },
+ "中富良野": null,
+ "ファーム富田ラベンダーイースト": null
 }
