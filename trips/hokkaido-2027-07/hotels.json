@@ -1,0 +1,204 @@
+{
+ "rooms": 1,
+ "adults": 2,
+ "jpy_to_twd": 0.21,
+ "alert_drop_jpy": 1000,
+ "keep_history": 60,
+ "hotels": [
+  {
+   "id": "sapporo-livemax-odori",
+   "nameZh": "天然溫泉 LiVEMAX PREMIUM 札幌大通公園",
+   "city": "札幌",
+   "checkin": "2027-07-15",
+   "checkout": "2027-07-16",
+   "jalan": "351085",
+   "booking": {
+    "query": "天然温泉ホテルリブマックスPREMIUM札幌大通公園",
+    "match": [
+     "リブマックスPREMIUM札幌大通公園"
+    ]
+   },
+   "pros": [
+    "西11丁目徒歩6分",
+    "カルルス温泉大浴場",
+    "含早¥15,328最便宜"
+   ],
+   "cons": [
+    "入湯稅另計",
+    "最便宜房型為半雙人床單人房勿選"
+   ]
+  },
+  {
+   "id": "sapporo-jr-inn",
+   "nameZh": "JR Inn 札幌",
+   "city": "札幌",
+   "checkin": "2027-07-15",
+   "checkout": "2027-07-16",
+   "jalan": "396626",
+   "booking": {
+    "query": "ＪＲイン札幌",
+    "match": [
+     "ＪＲイン札幌"
+    ]
+   },
+   "pros": [
+    "札幌駅西改札徒歩4分",
+    "含早"
+   ],
+   "cons": [
+    "未查到大浴場",
+    "¥21,704較貴"
+   ]
+  },
+  {
+   "id": "sapporo-dormy-premium",
+   "nameZh": "石狩之湯 Dormy Inn PREMIUM 札幌",
+   "city": "札幌",
+   "checkin": "2027-07-15",
+   "checkout": "2027-07-16",
+   "jalan": "310500",
+   "booking": {
+    "query": "石狩の湯ドーミーインPREMIUM札幌",
+    "match": [
+     "ドーミーインPREMIUM札幌"
+    ]
+   },
+   "pros": [
+    "大浴場品質最好",
+    "狸小路內"
+   ],
+   "cons": [
+    "札幌駅徒歩20分"
+   ]
+  },
+  {
+   "id": "furano-sunfuraton",
+   "nameZh": "Hotel Sun Furaton 富良野",
+   "city": "富良野",
+   "checkin": "2027-07-16",
+   "checkout": "2027-07-18",
+   "jalan": "387564",
+   "booking": {
+    "query": "ホテルサンフラトン",
+    "match": [
+     "サンフラトン"
+    ]
+   },
+   "pros": [
+    "富良野駅徒歩5-8分",
+    "¥18,084/晚唯一在預算帶"
+   ],
+   "cons": [
+    "無大浴場/溫泉"
+   ]
+  },
+  {
+   "id": "furano-north-country",
+   "nameZh": "Resort Inn North Country 富良野",
+   "city": "富良野",
+   "checkin": "2027-07-16",
+   "checkout": "2027-07-18",
+   "jalan": "307788",
+   "booking": {
+    "query": "リゾートイン ノースカントリー",
+    "match": [
+     "ノースカントリー"
+    ]
+   },
+   "pros": [
+    "田園景觀"
+   ],
+   "cons": [
+    "離站車7-10分",
+    "¥25,752/晚略超預算"
+   ]
+  },
+  {
+   "id": "furano-natulux",
+   "nameZh": "Furano Natulux Hotel",
+   "city": "富良野",
+   "checkin": "2027-07-16",
+   "checkout": "2027-07-18",
+   "jalan": "364002",
+   "booking": {
+    "query": "FURANO NATULUX HOTEL",
+    "match": [
+     "NATULUX"
+    ]
+   },
+   "pros": [
+    "富良野駅徒歩1分",
+    "Relax Spa大浴場"
+   ],
+   "cons": [
+    "¥31,480/晚超預算",
+    "大浴場非溫泉"
+   ]
+  },
+  {
+   "id": "jozankei-manseikaku-milione",
+   "nameZh": "定山溪萬世閣 Hotel Milione",
+   "city": "定山溪",
+   "checkin": "2027-07-18",
+   "checkout": "2027-07-19",
+   "jalan": "319724",
+   "booking": {
+    "query": "定山渓万世閣ホテルミリオーネ",
+    "match": [
+     "万世閣ホテルミリオーネ"
+    ]
+   },
+   "pros": [
+    "札幌站免費接駁",
+    "溫泉大浴場"
+   ],
+   "cons": [
+    "¥50,066/晚很貴",
+    "夕食有無待確認"
+   ]
+  },
+  {
+   "id": "noboribetsu-sekisuitei",
+   "nameZh": "登別石水亭",
+   "city": "登別",
+   "checkin": "2027-07-18",
+   "checkout": "2027-07-19",
+   "jalan": "349342",
+   "booking": {
+    "query": "登別 石水亭",
+    "match": [
+     "石水亭"
+    ]
+   },
+   "pros": [
+    "¥29,223/晚遠低於定山溪",
+    "札幌/新千歳接駁"
+   ],
+   "cons": [
+    "移動較長",
+    "不含早"
+   ]
+  },
+  {
+   "id": "noboribetsu-adex-inn",
+   "nameZh": "adex inn 登別",
+   "city": "登別",
+   "checkin": "2027-07-18",
+   "checkout": "2027-07-19",
+   "jalan": "340692",
+   "booking": {
+    "query": "adex inn 登別",
+    "match": [
+     "adex inn"
+    ]
+   },
+   "pros": [
+    "¥24,311最便宜",
+    "硫黄泉大浴場"
+   ],
+   "cons": [
+    "房內無浴缸"
+   ]
+  }
+ ]
+}

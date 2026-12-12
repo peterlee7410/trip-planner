@@ -1,0 +1,966 @@
+{
+ "meta": {
+  "destination": "北海道 札幌・富良野・美瑛・登別",
+  "origin": "TPE",
+  "start": "2027-07-15",
+  "end": "2027-07-19",
+  "travelers": 2,
+  "budgetTwd": 70000,
+  "source": "verified",
+  "verifiedAt": "2026-12-12"
+ },
+ "title": "北海道 5 天：札幌・富良野薰衣草・美瑛・登別溫泉",
+ "summary": "7 月中薰衣草盛開期，全程大眾運輸：札幌進、富良野住 2 晚看富田農場與美瑛花海、登別溫泉住 1 晚泡湯。機票與住宿已實查 2027 年 7 月價格，JR 班表以 2026 夏季為基準，2027 春須重查。",
+ "currency": "JPY",
+ "localToTwd": 0.21,
+ "flights": {
+  "arriveAirport": "CTS",
+  "departAirport": "CTS",
+  "estTwdTotal": 37500,
+  "advice": "建議酷航 TR892（7/15 13:00→17:55）去、虎航 IT235（7/19 12:05→15:20）回，2 人含行李估 NT$37,500（2026-12-12 實查票價 NT$34,606＋行李估）。旺季最便宜直飛已超過機票 NT$30,000 目標；想第一天就玩可改虎航 IT234 早班（06:20→11:05），含行李估 NT$43,704。",
+  "tips": [
+   "看到含行李跌破 NT$34,000 可考慮下手（tracker 已設警戒）",
+   "廉航託運訂票當下一起加購最便宜（酷航 20kg NT$925 起、虎航 NT$950）",
+   "兩家廉航分開買是兩張單程票，改退規則各自獨立",
+   "酷航夏季約二、四、六、日飛，回程週一未見班次故搭虎航"
+  ]
+ },
+ "passes": [
+  {
+   "name": "札幌－富良野エリアパス（4日，外國護照專用）",
+   "priceLocal": 11000,
+   "covers": "CTS・札幌・小樽・滝川・旭川・美瑛・富良野 JR，含特急指定席與フラノラベンダーエクスプレス（須劃位）",
+   "verdict": "買（7/16 啟用）：涵蓋 JR 段 13,670/人，事前購入 11,000 省 2,670/人；單買全程 JR 總額 14,900/人"
+  },
+  {
+   "name": "Hokkaido Rail Pass 5日（外國護照專用）",
+   "priceLocal": 22000,
+   "covers": "JR 北海道全線（除新幹線）",
+   "verdict": "不買：22,000 > 單買總額 14,900/人"
+  }
+ ],
+ "stays": [
+  {
+   "city": "札幌",
+   "checkin": "2027-07-15",
+   "checkout": "2027-07-16",
+   "area": "大通/札幌站周邊",
+   "why": "抵達日住市區，隔天早班特急往富良野；選有天然溫泉大浴場的飯店第一晚就能泡湯",
+   "candidates": [
+    {
+     "name": "天然温泉ホテルリブマックスPREMIUM札幌大通公園",
+     "estLocalPerNight": 15328,
+     "note": "Klook 實查 2027-07-15 雙床禁菸含早 ¥15,328（2026-12-12 查），西11丁目徒歩6分，カルルス温泉大浴場，7/12 前免費取消；入湯稅另計",
+     "trackId": "sapporo-livemax-odori",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/1094512-hotel-livemax-premium-sapporoodorikouen/"
+    },
+    {
+     "name": "ＪＲイン札幌",
+     "estLocalPerNight": 21704,
+     "note": "Klook 實查含早 ¥21,704，札幌駅西改札徒歩4分，隔天移動最方便；未查到大浴場",
+     "trackId": "sapporo-jr-inn",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/267387-jr-inn-sapporo/"
+    },
+    {
+     "name": "石狩の湯 ドーミーインPREMIUM札幌",
+     "estLocalPerNight": 22733,
+     "note": "Klook 實查不含早 ¥22,733，大浴場石狩の湯品質最好，大通徒歩約6分",
+     "trackId": "sapporo-dormy-premium",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/436336-dormy-inn-premium-sapporo/"
+    }
+   ]
+  },
+  {
+   "city": "富良野",
+   "checkin": "2027-07-16",
+   "checkout": "2027-07-18",
+   "area": "JR富良野駅周邊",
+   "why": "薰衣草季以富良野駅為據點搭富良野線往美瑛/花田；美瑛站前實價 ¥51,550/晚起且餐飲少，不住美瑛",
+   "candidates": [
+    {
+     "name": "ホテルサンフラトン",
+     "estLocalPerNight": 18084,
+     "note": "Klook 實查 2 晚總 ¥36,168（2026-12-12 查），富良野駅徒歩5-8分，獨立衛浴無大浴場，7/15 前免費取消；唯一落在預算帶",
+     "trackId": "furano-sunfuraton",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/238535-hotel-sunfuraton/"
+    },
+    {
+     "name": "リゾートイン ノースカントリー",
+     "estLocalPerNight": 25752,
+     "note": "Klook 實查 ¥25,752/晚，離站車7-10分，田園景觀",
+     "trackId": "furano-north-country",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/377592-resort-inn-north-country/"
+    },
+    {
+     "name": "FURANO NATULUX HOTEL",
+     "estLocalPerNight": 31480,
+     "note": "Klook 實查 ¥31,480/晚超預算，富良野駅徒歩1分，Relax Spa 大浴場非溫泉；位置優先對照",
+     "trackId": "furano-natulux",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/269409-furano-natulux-hotel/"
+    }
+   ]
+  },
+  {
+   "city": "登別",
+   "checkin": "2027-07-18",
+   "checkout": "2027-07-19",
+   "area": "登別温泉街",
+   "why": "溫泉夜選登別：實價遠低於定山溪（定山溪萬世閣 ¥50,066/晚），隔天去新千歳也較近；代價是 7/18 移動較長",
+   "candidates": [
+    {
+     "name": "登別 石水亭",
+     "estLocalPerNight": 29223,
+     "note": "Klook 實查和室禁菸不含早 ¥29,223（2026-12-12 查），溫泉大浴場，札幌/新千歳接駁單程¥1,000要預約，7/11 前免費取消；含餐方案待查",
+     "trackId": "noboribetsu-sekisuitei",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/88605-noboribetsu-sekisuitei/"
+    },
+    {
+     "name": "adex inn",
+     "estLocalPerNight": 24311,
+     "note": "Klook 實查 ¥24,311 最便宜，但房內無浴缸，靠硫黄泉大浴場＋第一滝本館大浴場免費使用；預算備案",
+     "trackId": "noboribetsu-adex-inn",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/494071-adex-inn/"
+    },
+    {
+     "name": "定山渓万世閣ホテルミリオーネ（定山溪替代）",
+     "estLocalPerNight": 50066,
+     "note": "Klook 實查含早 ¥50,066，札幌站免費接駁動線最順但很貴；預算放寬才選",
+     "trackId": "jozankei-manseikaku-milione",
+     "url": "https://www.klook.com/zh-TW/hotels/detail/54003-jozankei-manseikaku-hotel-milione/"
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-07-15",
+   "title": "抵達札幌・大通夜景",
+   "base": "札幌",
+   "items": [
+    "17:55 抵達新千歳，快速エアポート進札幌、check-in",
+    "19:30 大通公園散步、さっぽろテレビ塔夜景（至21:50）",
+    "晚餐湯咖哩或成吉思汗，飯店溫泉大浴場泡湯"
+   ],
+   "legs": [
+    {
+     "leg": "新千歳空港 → 札幌（JR快速エアポート）",
+     "src": "https://www.jrhokkaido.co.jp/airport/index.html",
+     "options": [
+      {
+       "dep": "約10分間隔",
+       "arr": "33–43分後",
+       "train": "特別快速/快速エアポート",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "自由席1,230円；uシート指定席+1,000円（チケットレス800円），2026基準"
+      }
+     ],
+     "tip": "依航班搭最近一班；エリアパス隔天才啟用，本段單買"
+    }
+   ],
+   "food": [
+    "湯咖哩（大通周邊）",
+    "成吉思汗烤羊肉"
+   ],
+   "tips": [
+    "抵達日不排遠點",
+    "備現金：富良野線與部分景點現金為主"
+   ],
+   "mapStops": [
+    "新千歳空港",
+    "札幌駅",
+    "大通公園",
+    "さっぽろテレビ塔",
+    "狸小路商店街"
+   ],
+   "map": [
+    {
+     "label": "新千歳空港",
+     "sub": "17:55 抵達",
+     "icon": "✈️",
+     "query": "新千歳空港",
+     "x": 62,
+     "y": 78
+    },
+    {
+     "label": "札幌駅",
+     "sub": "19:00 check-in",
+     "icon": "🚃",
+     "query": "札幌駅",
+     "x": 38,
+     "y": 42
+    },
+    {
+     "label": "大通公園",
+     "sub": "19:30 散步",
+     "icon": "🌳",
+     "query": "大通公園",
+     "x": 36,
+     "y": 50
+    },
+    {
+     "label": "テレビ塔",
+     "sub": "20:00 夜景",
+     "icon": "🗼",
+     "query": "さっぽろテレビ塔",
+     "x": 44,
+     "y": 50
+    },
+    {
+     "label": "狸小路",
+     "sub": "21:00 晚餐",
+     "icon": "🍜",
+     "query": "狸小路商店街",
+     "x": 34,
+     "y": 58
+    }
+   ],
+   "pois": [
+    {
+     "type": "food",
+     "label": "湯咖哩",
+     "sub": "大通周邊",
+     "x": 24,
+     "y": 62,
+     "fx": 36,
+     "fy": 50,
+     "query": "札幌 スープカレー 大通"
+    },
+    {
+     "type": "locker",
+     "label": "札幌駅寄物",
+     "sub": "大件行李",
+     "x": 48,
+     "y": 34,
+     "fx": 38,
+     "fy": 42,
+     "query": "札幌駅 コインロッカー"
+    }
+   ],
+   "photos": [
+    {
+     "name": "新千歳空港",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/New_Chitose_Airport.jpg/960px-New_Chitose_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:New_Chitose_Airport.jpg",
+     "artist": "ja:user:Hykw-a4",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "name": "札幌駅",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/JR_Sapporo_Sta03n3200.jpg/960px-JR_Sapporo_Sta03n3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JR_Sapporo_Sta03n3200.jpg",
+     "artist": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "name": "大通公園",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Odori_Park_%2815982613668%29.jpg/960px-Odori_Park_%2815982613668%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Odori_Park_(15982613668).jpg",
+     "artist": "redlegsfan21",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "name": "さっぽろテレビ塔",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sapporo_television_tower_01.jpg/960px-Sapporo_television_tower_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sapporo_television_tower_01.jpg",
+     "artist": "欅 (Keyaki)",
+     "license": "CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-16",
+   "title": "🪻 富良野薰衣草・富田農場",
+   "base": "富良野",
+   "items": [
+    "07:41 特急フラノラベンダーエクスプレス 札幌→富良野（09:44到），寄行李",
+    "11:00 ファーム富田：薰衣草田＋彩りの畑（入園免費，7月約8:30–17:30），薰衣草霜淇淋¥450",
+    "15:30 ラベンダーイースト（2027營業6/19–7/19，9:30–16:30）",
+    "傍晚ニングルテラス散步，晚餐唯我独尊蛋包咖哩"
+   ],
+   "legs": [
+    {
+     "leg": "札幌 → 富良野（特急フラノラベンダーエクスプレス）",
+     "src": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/260325_KO_Furano-Biei.pdf",
+     "options": [
+      {
+       "dep": "07:41",
+       "arr": "09:44",
+       "train": "フラノラベンダーエクスプレス",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "2026年7月每日運行、全車指定席、5,440円（エリアパス涵蓋）；2027運行日未公布，預期7月中旬每日"
+      },
+      {
+       "dep": "08:50",
+       "arr": "約11:27",
+       "train": "高速ふらの号（中央バス）",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": false,
+       "note": "2,700円、免預約，エリアパス不涵蓋"
+      }
+     ],
+     "tip": "旺季指定席先劃；エリアパス本日啟用"
+    },
+    {
+     "leg": "富良野 → 中富良野 → ファーム富田（JR富良野線+步行）",
+     "src": "https://www.farm-tomita.co.jp/access/",
+     "options": [
+      {
+       "dep": "上午",
+       "arr": "約11分後",
+       "train": "JR富良野線 普通",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "320円，中富良野站下車步行約25分；2027無ラベンダー畑駅（ノロッコ号2026-09-23停駛）"
+      }
+     ],
+     "tip": "富良野線1–2小時1本，先確認回程班次；IC卡不可、現金"
+    }
+   ],
+   "food": [
+    "薰衣草霜淇淋 ¥450",
+    "唯我独尊 蛋包咖哩 ¥1,980",
+    "哈密瓜（富良野名產，估）"
+   ],
+   "tips": [
+    "週五人潮小於週六，最熱門的富田排今天",
+    "富田官方：例年7月上旬～中旬見頃ピーク，彩りの畑7月中旬～下旬，今日正交疊"
+   ],
+   "mapStops": [
+    "札幌駅",
+    "富良野駅",
+    "中富良野駅",
+    "ファーム富田",
+    "ラベンダーイースト",
+    "ニングルテラス"
+   ],
+   "map": [
+    {
+     "label": "札幌駅",
+     "sub": "07:41 特急出發",
+     "icon": "🚃",
+     "query": "札幌駅",
+     "x": 14,
+     "y": 72
+    },
+    {
+     "label": "富良野駅",
+     "sub": "09:44 抵達寄行李",
+     "icon": "🚃",
+     "query": "富良野駅",
+     "x": 66,
+     "y": 52
+    },
+    {
+     "label": "中富良野駅",
+     "sub": "10:30 步行25分",
+     "icon": "🚶",
+     "query": "中富良野駅",
+     "x": 58,
+     "y": 40
+    },
+    {
+     "label": "ファーム富田",
+     "sub": "11:00 薰衣草田",
+     "icon": "🪻",
+     "query": "ファーム富田",
+     "x": 50,
+     "y": 32
+    },
+    {
+     "label": "ラベンダーイースト",
+     "sub": "15:30 花田",
+     "icon": "🪻",
+     "query": "ラベンダーイースト",
+     "x": 74,
+     "y": 30
+    },
+    {
+     "label": "ニングルテラス",
+     "sub": "17:30 散步",
+     "icon": "🌲",
+     "query": "ニングルテラス",
+     "x": 70,
+     "y": 62
+    }
+   ],
+   "pois": [
+    {
+     "type": "food",
+     "label": "唯我独尊",
+     "sub": "蛋包咖哩",
+     "x": 80,
+     "y": 70,
+     "fx": 66,
+     "fy": 52,
+     "query": "唯我独尊 富良野"
+    },
+    {
+     "type": "locker",
+     "label": "富良野駅寄物",
+     "sub": "行李",
+     "x": 58,
+     "y": 60,
+     "fx": 66,
+     "fy": 52,
+     "query": "富良野駅 コインロッカー"
+    }
+   ],
+   "photos": [
+    {
+     "name": "中富良野駅",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/JR_Furano-Line_Naka-Furano_Station_building.jpg/960px-JR_Furano-Line_Naka-Furano_Station_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JR_Furano-Line_Naka-Furano_Station_building.jpg",
+     "artist": "Mister0124",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "name": "ファーム富田",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sign_of_Farm_Tomita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Sign_of_Farm_Tomita.jpg",
+     "artist": "Wikimedia Commons",
+     "license": "CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-17",
+   "title": "美瑛：青池・四季彩之丘",
+   "base": "富良野",
+   "items": [
+    "08:00 富良野→美瑛（富良野線），道北バス往白金青い池（上午光線最好，入園免費）",
+    "11:00 白ひげの滝，巴士回美瑛午餐（びえいカレーうどん）",
+    "13:30 四季彩の丘（入園¥800，現金のみ，美馬牛站步行約25分）",
+    "16:30 美瑛拼布之路電動自行車短程（估¥600/時）或美瑛選果，傍晚回富良野"
+   ],
+   "legs": [
+    {
+     "leg": "富良野 ⇄ 美瑛（JR富良野線）",
+     "src": "https://www.city.furano.hokkaido.jp/fs/7/1/9/3/4/_/___20260314_HP______.pdf",
+     "options": [
+      {
+       "dep": "上午",
+       "arr": "37–44分後",
+       "train": "JR富良野線 普通",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "800円、1–2小時1本；回程例14:19/16:10/17:03（2026基準）"
+      }
+     ],
+     "tip": "IC卡不可、現金；部分列車美瑛止，看終點"
+    },
+    {
+     "leg": "美瑛 → 青池・白鬚瀑布（道北バス）",
+     "src": "https://dohokubus.blogspot.com/2026/09/r810013942.html",
+     "options": [
+      {
+       "dep": "09:00",
+       "arr": "約09:22",
+       "train": "道北バス39・42番→白金青い池入口",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "800円、1日10本，青池回美瑛末班18:05（2026基準）；非預約制夏季易滿員，提早排隊"
+      },
+      {
+       "dep": "上午/下午各1便",
+       "arr": "",
+       "train": "美遊バス（観光協会）",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": false,
+       "note": "青池+四季彩之丘+白鬚瀑布 大人5,000円～（2026計畫值估）；省力但貴，2027未公布"
+      }
+     ],
+     "tip": "乘車處在美瑛站對面信用金庫旁；四季彩之丘無路線巴士"
+    }
+   ],
+   "food": [
+    "びえいカレーうどん",
+    "美瑛選果（在地蔬果/霜淇淋）"
+   ],
+   "tips": [
+    "週六人多，青池排上午第一班巴士",
+    "四季彩之丘園內多現金のみ，備零錢",
+    "行李寄四季の情報館（小¥200/中¥300/大¥500），美瑛站內無櫃"
+   ],
+   "mapStops": [
+    "富良野駅",
+    "美瑛駅",
+    "白金青い池",
+    "白ひげの滝",
+    "四季彩の丘",
+    "パッチワークの路"
+   ],
+   "map": [
+    {
+     "label": "富良野駅",
+     "sub": "08:00 出發",
+     "icon": "🚃",
+     "query": "富良野駅",
+     "x": 46,
+     "y": 86
+    },
+    {
+     "label": "美瑛駅",
+     "sub": "08:45 轉巴士",
+     "icon": "🚃",
+     "query": "美瑛駅",
+     "x": 44,
+     "y": 58
+    },
+    {
+     "label": "青い池",
+     "sub": "09:30 青池",
+     "icon": "💙",
+     "query": "白金青い池",
+     "x": 72,
+     "y": 34
+    },
+    {
+     "label": "白ひげの滝",
+     "sub": "11:00 瀑布",
+     "icon": "💧",
+     "query": "白ひげの滝",
+     "x": 80,
+     "y": 26
+    },
+    {
+     "label": "四季彩の丘",
+     "sub": "13:30 花海",
+     "icon": "🌼",
+     "query": "四季彩の丘",
+     "x": 34,
+     "y": 40
+    },
+    {
+     "label": "拼布之路",
+     "sub": "16:30 自行車",
+     "icon": "🚲",
+     "query": "パッチワークの路",
+     "x": 26,
+     "y": 52
+    }
+   ],
+   "pois": [
+    {
+     "type": "food",
+     "label": "美瑛選果",
+     "sub": "午餐/霜淇淋",
+     "x": 56,
+     "y": 64,
+     "fx": 44,
+     "fy": 58,
+     "query": "美瑛選果"
+    },
+    {
+     "type": "locker",
+     "label": "四季の情報館",
+     "sub": "寄物¥200起",
+     "x": 36,
+     "y": 66,
+     "fx": 44,
+     "fy": 58,
+     "query": "四季の情報館 美瑛"
+    }
+   ],
+   "photos": [
+    {
+     "name": "美瑛駅",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/JRHokkaidoB%EF%BD%89ei-eki.JPG/960px-JRHokkaidoB%EF%BD%89ei-eki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JRHokkaidoB%EF%BD%89ei-eki.JPG",
+     "artist": "Asasa198",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "name": "白ひげの滝",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/960px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+     "artist": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-18",
+   "title": "♨️ 登別溫泉・地獄谷",
+   "base": "登別",
+   "items": [
+    "上午 富良野→札幌（滝川轉特急），札幌午餐/寄物",
+    "下午 札幌→登別（特急，估），巴士進登別溫泉街 check-in",
+    "15:30 登別地獄谷散步（免費）",
+    "傍晚溫泉旅館大浴場泡湯、晚餐"
+   ],
+   "legs": [
+    {
+     "leg": "富良野 → 札幌（JR滝川轉乘）",
+     "src": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20251113_KO_winter_hurano_biei.pdf",
+     "options": [
+      {
+       "dep": "上午",
+       "arr": "約2.5小時後",
+       "train": "根室本線普通+滝川轉特急",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "4,760円，エリアパス涵蓋（2026基準）"
+      },
+      {
+       "dep": "16:53",
+       "arr": "18:52",
+       "train": "フラノラベンダーエクスプレス",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": false,
+       "note": "5,440円；到札幌太晚接不上登別，僅札幌住宿備案"
+      }
+     ],
+     "tip": "去登別住宿必須上午離開富良野"
+    },
+    {
+     "leg": "札幌 → 登別温泉（JR特急+巴士）",
+     "src": "https://www.jrhokkaido.co.jp/",
+     "options": [
+      {
+       "dep": "午後",
+       "arr": "約1小時20分後",
+       "train": "特急北斗/すずらん→登別駅+巴士15-25分",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "估：JR約¥5,500/人（エリアパス不涵蓋登別段）+巴士約¥350/人，2027班表重查"
+      }
+     ],
+     "tip": "石水亭有札幌/新千歳接駁單程¥1,000要預約，可比較"
+    }
+   ],
+   "food": [
+    "札幌午餐：味噌拉麵",
+    "溫泉旅館晚餐（方案待確認）"
+   ],
+   "tips": [
+    "地獄谷傍晚光線好、遊客少",
+    "泡湯前確認紋身規定（部分設施不可）"
+   ],
+   "mapStops": [
+    "富良野駅",
+    "札幌駅",
+    "登別駅",
+    "登別温泉",
+    "登別地獄谷"
+   ],
+   "map": [
+    {
+     "label": "富良野駅",
+     "sub": "09:00 出發",
+     "icon": "🚃",
+     "query": "富良野駅",
+     "x": 78,
+     "y": 24
+    },
+    {
+     "label": "札幌駅",
+     "sub": "12:00 午餐轉乘",
+     "icon": "🚃",
+     "query": "札幌駅",
+     "x": 34,
+     "y": 44
+    },
+    {
+     "label": "登別駅",
+     "sub": "15:00 巴士進溫泉街",
+     "icon": "🚃",
+     "query": "登別駅",
+     "x": 30,
+     "y": 72
+    },
+    {
+     "label": "登別溫泉",
+     "sub": "15:30 check-in",
+     "icon": "♨️",
+     "query": "登別温泉",
+     "x": 20,
+     "y": 84
+    },
+    {
+     "label": "地獄谷",
+     "sub": "16:00 散步",
+     "icon": "🌋",
+     "query": "登別地獄谷",
+     "x": 12,
+     "y": 74
+    }
+   ],
+   "pois": [
+    {
+     "type": "food",
+     "label": "札幌味噌拉麵",
+     "sub": "午餐",
+     "x": 44,
+     "y": 52,
+     "fx": 34,
+     "fy": 44,
+     "query": "札幌 味噌ラーメン 札幌駅"
+    },
+    {
+     "type": "locker",
+     "label": "札幌駅寄物",
+     "sub": "轉乘空檔",
+     "x": 26,
+     "y": 36,
+     "fx": 34,
+     "fy": 44,
+     "query": "札幌駅 コインロッカー"
+    }
+   ],
+   "photos": [
+    {
+     "name": "登別駅",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Noboribetsu_Station_202608.jpg/960px-Noboribetsu_Station_202608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_Station_202608.jpg",
+     "artist": "掬茶",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "name": "登別温泉",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Noboribetsu_hot_spring_jigokudani.JPG/960px-Noboribetsu_hot_spring_jigokudani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_hot_spring_jigokudani.JPG",
+     "artist": "User:欅",
+     "license": "CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "date": "2027-07-19",
+   "title": "回程・新千歳",
+   "base": "—",
+   "items": [
+    "早餐後再泡一次湯，退房",
+    "上午 登別溫泉→新千歳空港（巴士估約1小時，或接駁預約）",
+    "12:05 虎航 IT235 CTS→TPE（15:20到）"
+   ],
+   "legs": [
+    {
+     "leg": "登別温泉 → 新千歳空港（巴士）",
+     "src": "https://www.jrhokkaido.co.jp/",
+     "options": [
+      {
+       "dep": "上午",
+       "arr": "約1小時後",
+       "train": "高速バス/旅館接駁（估）",
+       "no": "",
+       "pf": "",
+       "apf": "",
+       "rec": true,
+       "note": "估¥1,800/人；石水亭接駁單程¥1,000要預約，2027時刻重查，航班12:05勿壓太晚"
+      }
+     ],
+     "tip": "海の日連假，機場留緩衝；エリアパス今日仍有效可改JR經札幌"
+    }
+   ],
+   "food": [
+    "機場午餐/伴手禮（估）"
+   ],
+   "tips": [
+    "7/19 是海の日連假，提早到機場",
+    "エリアパス 7/16 啟用 4 日含今日"
+   ],
+   "mapStops": [
+    "登別温泉",
+    "新千歳空港"
+   ],
+   "map": [
+    {
+     "label": "登別溫泉",
+     "sub": "09:00 退房出發",
+     "icon": "♨️",
+     "query": "登別温泉",
+     "x": 24,
+     "y": 70
+    },
+    {
+     "label": "新千歳空港",
+     "sub": "10:30 報到",
+     "icon": "✈️",
+     "query": "新千歳空港",
+     "x": 58,
+     "y": 52
+    },
+    {
+     "label": "桃園機場",
+     "sub": "15:20 抵達",
+     "icon": "✈️",
+     "query": "桃園國際機場",
+     "x": 84,
+     "y": 20
+    }
+   ],
+   "pois": [
+    {
+     "type": "food",
+     "label": "機場伴手禮",
+     "sub": "白色戀人等",
+     "x": 70,
+     "y": 64,
+     "fx": 58,
+     "fy": 52,
+     "query": "新千歳空港 お土産"
+    }
+   ],
+   "photos": []
+  }
+ ],
+ "route": [
+  {
+   "label": "TPE",
+   "icon": "✈️",
+   "date": "7/15",
+   "hot": false,
+   "query": "桃園國際機場"
+  },
+  {
+   "label": "CTS",
+   "icon": "🛬",
+   "date": "7/15",
+   "hot": false,
+   "query": "新千歳空港"
+  },
+  {
+   "label": "札幌",
+   "icon": "🏙️",
+   "date": "7/15",
+   "hot": false,
+   "query": "札幌駅"
+  },
+  {
+   "label": "富良野",
+   "icon": "🪻",
+   "date": "7/16",
+   "hot": true,
+   "query": "ファーム富田"
+  },
+  {
+   "label": "美瑛",
+   "icon": "🌼",
+   "date": "7/17",
+   "hot": true,
+   "query": "四季彩の丘"
+  },
+  {
+   "label": "登別溫泉",
+   "icon": "♨️",
+   "date": "7/18",
+   "hot": false,
+   "query": "登別温泉"
+  },
+  {
+   "label": "CTS",
+   "icon": "✈️",
+   "date": "7/19",
+   "hot": false,
+   "query": "新千歳空港"
+  },
+  {
+   "label": "TPE",
+   "icon": "🏠",
+   "date": "7/19",
+   "hot": false,
+   "query": "桃園國際機場"
+  }
+ ],
+ "costs": [
+  {
+   "cat": "交通",
+   "label": "札幌－富良野エリアパス×2（事前購入，7/16啟用）",
+   "local": 22000,
+   "note": "11,000×2；涵蓋7/16–19 JR段",
+   "optional": false
+  },
+  {
+   "cat": "交通",
+   "label": "快速エアポート CTS→札幌（7/15，パス外）×2",
+   "local": 2460,
+   "note": "1,230×2",
+   "optional": false
+  },
+  {
+   "cat": "交通",
+   "label": "道北バス 美瑛⇄青池×2",
+   "local": 3200,
+   "note": "800×2往復；美遊バス替代方案約10,000（估）",
+   "optional": false
+  },
+  {
+   "cat": "交通",
+   "label": "札幌→登別 JR特急+巴士×2（估）",
+   "local": 11700,
+   "note": "估(5,500+350)×2，エリアパス不涵蓋，2027重查",
+   "optional": false
+  },
+  {
+   "cat": "交通",
+   "label": "登別溫泉→新千歳 巴士×2（估）",
+   "local": 3600,
+   "note": "估1,800×2；旅館接駁1,000/人要預約",
+   "optional": false
+  },
+  {
+   "cat": "門票與活動",
+   "label": "四季彩の丘入園料",
+   "local": 1600,
+   "note": "800×2 官方價，現金のみ；Klook比價見 research/klook-links.json",
+   "optional": false
+  },
+  {
+   "cat": "門票與活動",
+   "label": "美瑛電動自行車（估）",
+   "local": 3600,
+   "note": "估600/時×3時×2",
+   "optional": false
+  },
+  {
+   "cat": "門票與活動",
+   "label": "さっぽろテレビ塔",
+   "local": 2400,
+   "note": "1,200×2",
+   "optional": true
+  },
+  {
+   "cat": "門票與活動",
+   "label": "Klook 富良野美瑛一日團（替代方案）",
+   "local": 15000,
+   "note": "7,500×2，2026-12-12實查夏季價、2027估；札幌出發回札幌，與住富良野排法二選一 https://www.klook.com/zh-TW/activity/178974-furano-winter-reverie-christmas-tree-blue-pond-ningle-terrace/",
+   "optional": true
+  }
+ ],
+ "foodLevels": {
+  "save": 3500,
+  "normal": 5500,
+  "loose": 8000
+ },
+ "checklist": [
+  "機票：tracker 追蹤中，含行李跌破 NT$34,000 考慮下手；廉航託運訂票時一起加購",
+  "住宿：Klook 實價已查（2026-12-12），富良野/登別旺季房少，決定後儘早訂可免費取消方案",
+  "2027 春重查：フラノラベンダーエクスプレス運行日、JR 改點、道北バス夏季時刻、登別巴士時刻",
+  "エリアパス事前購入（外國護照）＋特急指定席劃位：7/16 ラベンダーEXP、7/18 滝川轉乘特急",
+  "出發前看富田農場「ファーム日誌」花況；備現金（富良野線、四季彩之丘現金のみ、寄物櫃硬幣）",
+  "石水亭接駁/含餐方案確認與預約；泡湯紋身規定確認",
+  "預算提醒：目前估算約 NT$76,000，超預算約 6,000；機票促銷（-3,500）＋餐費省一點（-2,100）可壓回 7 萬上下"
+ ]
+}
