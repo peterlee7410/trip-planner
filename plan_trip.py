@@ -255,7 +255,9 @@ SCOUTS = {
                 "依初稿每日行程，查主要移動段落（機場進出、城市間）旅遊當天的官方時刻；市區巴士地鐵只寫發車頻率。JR 西日本用 timetable.jr-odekake.net。"),
     "local": ("景點與活動", 8,
               '{"days": {"YYYY-MM-DD": {"items": [...], "food": [...], "tips": [...], "mapStops": [...], "map": [與 trip.json days[].map 同結構，sub 的時間要和 items 一致]}}, "costs": [與 trip.json costs 同結構], "checklist": [...], "sources": ["網址"]}',
-              "確認主要景點在旅遊日期的營業時間、門票、當週活動；不要大改每天去的城市，只修正時間、票價與順序。"),
+              "確認主要景點在旅遊日期的營業時間、門票、當週活動；不要大改每天去的城市，只修正時間、票價與順序。"
+              "若 research/klook-links.json 存在，門票與活動的 costs note 附上對應的 Klook 連結供比價；"
+              "Klook 價格未實查前標「估」，不要爬 Klook 搜尋頁（robots 禁止），不代訂。"),
 }
 
 
@@ -354,6 +356,20 @@ def run_jalan(a, d, t):
         log(f"住宿實查 {st} {s['checkin']}：{len(r['hotels'])} 間有空房，合格 {len(pool['hotels'])} 間")
         ok += 1
     return ok
+
+
+def run_klook(a, d, t):
+    """產生門票與活動的 Klook 比價搜尋連結到 research/klook-links.json；失敗只 log 不中斷。
+    Klook 無公開 API 且 robots 禁止爬搜尋頁，所以只組連結，價格由使用者點連結現查。"""
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import klook_links
+        links = klook_links.write_links(d, t)
+        log(f"Klook 比價連結：{len(links)} 筆（research/klook-links.json）")
+        return len(links)
+    except Exception as e:
+        log(f"Klook 比價連結：失敗，略過（{str(e)[:80]}）")
+        return 0
 
 
 def hotel_pool(hotels, max_walk=15, max_bus=25):
@@ -764,6 +780,7 @@ def main():
     update_index(a, t)
     errs = validate.check(a.slug)
     log(f"初稿完成：{len(t.get('days', []))} 天；驗證 {'OK' if not errs else '有問題：' + '；'.join(errs[:3])}")
+    run_klook(a, d, t)  # scouts 執行前先備好 Klook 比價連結，local 查證時引用
     if a.draft_only:
         return
 
